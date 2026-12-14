@@ -18,7 +18,7 @@ spec:
     spec:
       containers:
       - name: bankapp
-        image: smily786/bankapp:v4
+        image: smily786/bankapp:latest
         ports:
         - containerPort: 8080
         env:
